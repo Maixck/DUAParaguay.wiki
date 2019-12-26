@@ -16,7 +16,7 @@ To create a new slide the only thing needed is to add a div html element with th
 ```
 
 ## Mark a element as auto-read:
-In order to designate an html element as auto-read, add the class js-read-auto to the element to be read. The code automatically adds this element into a queu in the order they appear in the dom.
+In order to designate an html element as auto-read, add the class js-read-auto to the element to be read. The code automatically adds this element into a queue in the order they appear in the DOM.
 ```html
     <div class="js-read-auto">
         Read my text.
